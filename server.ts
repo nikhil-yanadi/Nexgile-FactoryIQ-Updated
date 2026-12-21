@@ -3,7 +3,6 @@ import cookieParser from 'cookie-parser';
 import express from 'express';
 import fs from 'fs';
 import path from 'path';
-import {createServer as createViteServer} from 'vite';
 import {initDatabase} from './server/db';
 import {initPhase2Database} from './server/schemaPhase2';
 import authRoutes from './server/routes/auth';
@@ -46,6 +45,7 @@ async function startServer(): Promise<void> {
   });
 
   if (!isProduction) {
+    const {createServer: createViteServer} = await import('vite');
     const vite = await createViteServer({
       server: {
         middlewareMode: true,

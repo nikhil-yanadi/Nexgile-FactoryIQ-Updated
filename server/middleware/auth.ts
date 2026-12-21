@@ -86,6 +86,22 @@ export function clearSessionCookie(req: Request, res: Response): void {
   res.setHeader('Set-Cookie', parts.join('; '));
 }
 
+function getAllowedOrigins(): Set<string> {
+  const raw = process.env.ALLOWED_ORIGIN?.trim() || '';
+  if (!raw) return new Set();
+  const allowed = new Set<string>();
+  for (const part of raw.split(',')) {
+    const trimmed = part.trim();
+    if (!trimmed) continue;
+    try {
+      allowed.add(new URL(trimmed).origin.toLowerCase());
+    } catch {
+      // Ignore malformed origin entries
+    }
+  }
+  return allowed;
+}
+
 export function verifySameOrigin(
   req: Request,
   res: Response,
@@ -101,13 +117,21 @@ export function verifySameOrigin(
 
   if (origin) {
     try {
-      const originHost = new URL(origin).host.toLowerCase();
+      const parsedOrigin = new URL(origin);
+      const originFull = parsedOrigin.origin.toLowerCase();
+      const originHost = parsedOrigin.host.toLowerCase();
       const forwardedHost =
         typeof req.headers['x-forwarded-host'] === 'string'
           ? req.headers['x-forwarded-host'].split(',')[0].trim().toLowerCase()
           : '';
       const host = (req.headers.host || '').toLowerCase();
-      if (originHost === host || (forwardedHost && originHost === forwardedHost)) {
+      const allowedOrigins = getAllowedOrigins();
+
+      if (
+        originHost === host ||
+        (forwardedHost && originHost === forwardedHost) ||
+        allowedOrigins.has(originFull)
+      ) {
         next();
         return;
       }
