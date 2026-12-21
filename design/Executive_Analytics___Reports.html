@@ -1,0 +1,581 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Executive Analytics &amp; Reports — FactoryIQ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="18407a855b2fc4f3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-navy': '#101B2D',
+        'sidebar-surface': '#1B2940',
+        'sidebar-border': '#25354E',
+        'on-sidebar': '#F1F5F9',
+        'on-sidebar-muted': '#94A3B8',
+        'status-healthy': '#15803D',
+        'status-healthy-bg': '#DCFCE7',
+        'on-status-healthy': '#EFF4F1',
+        'status-risk': '#B45309',
+        'status-risk-bg': '#FEF3C7',
+        'on-status-risk': '#F6F2EF',
+        'status-delayed': '#B91C1C',
+        'status-delayed-bg': '#FEE2E2',
+        'on-status-delayed': '#E6D3D3',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#0F766E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CCFBF1',
+        'light-on-tertiary-container': '#134E4A',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F4F6FA',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F4F6FA',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#101B2D',
+        'light-inverse-on-surface': '#F1F5F9',
+        'light-inverse-primary': '#93C5FD',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#5EEAD4',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#115E59',
+        'dark-on-tertiary-container': '#CCFBF1',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1320',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0B1320',
+        'dark-surface-dim': '#080E18',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#080E18',
+        'dark-surface-container-low': '#101B2D',
+        'dark-surface-container': '#172338',
+        'dark-surface-container-high': '#1E2D45',
+        'dark-surface-container-highest': '#283954',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#2563EB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="flex min-h-screen">
+    <!-- Persistent Dark Navy Sidebar -->
+    <aside class="w-60 shrink-0 bg-sidebar-navy text-on-sidebar flex flex-col border-r border-sidebar-border min-h-screen">
+      <div class="h-14 px-gutter-md flex items-center gap-gutter-sm border-b border-sidebar-border">
+        <div class="w-8 h-8 rounded bg-light-primary flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5 text-light-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01M9 12h.01M15 12h.01"></path>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="font-headline text-title-md text-on-sidebar leading-none">FactoryIQ</div>
+          <div class="font-body text-label-sm text-on-sidebar-muted mt-0.5">Manufacturing Portal</div>
+        </div>
+      </div>
+
+      <nav class="flex-1 py-gutter-md px-gutter-sm space-y-1 overflow-y-auto" aria-label="Primary Navigation">
+        <a href="../executive-project-dashboard/ExecutiveProjectDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">dashboard</span><span>Overview</span></a>
+        <a href="../project-portfolio/ProjectPortfolio.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">folder_managed</span><span>Programs &amp; Projects</span></a>
+        <a href="../production-operations-dashboard/ProductionOperationsDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">precision_manufacturing</span><span>Production</span></a>
+        <a href="../quality-management-dashboard/QualityManagementDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">verified</span><span>Quality &amp; Compliance</span></a>
+        <a href="../supply-chain-overview/SupplyChainOverview.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">local_shipping</span><span>Supply Chain</span></a>
+        <a href="../inventory-logistics/InventoryLogistics.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">inventory_2</span><span>Inventory</span></a>
+        <a href="../after-sales-service-dashboard/AfterSalesServiceDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">support_agent</span><span>After-Sales Service</span></a>
+        <a href="../documents-collaboration/DocumentsCollaboration.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">description</span><span>Documents &amp; Knowledge</span></a>
+        <a href="../executive-analytics-reports/ExecutiveAnalyticsReports.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded bg-sidebar-surface text-on-sidebar font-label text-label-md border-l-2 border-light-primary"><span class="material-symbols-outlined text-title-md text-light-primary">bar_chart</span><span>Analytics &amp; Reports</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">settings</span><span>Settings</span></a>
+      </nav>
+
+      <div class="p-gutter-md border-t border-sidebar-border text-body-sm text-on-sidebar-muted">
+        <div class="flex items-center justify-between"><span>BI Warehouse Sync</span><span class="inline-flex items-center gap-1.5 text-status-healthy-bg font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-status-healthy-bg"></span>Live</span></div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <nav class="flex items-center gap-1.5 text-body-sm text-light-on-surface-variant" aria-label="Breadcrumb">
+          <span>FactoryIQ</span><span class="material-symbols-outlined text-body-md">chevron_right</span><span>Analytics &amp; Reports</span><span class="material-symbols-outlined text-body-md">chevron_right</span><span class="text-light-on-surface font-medium">Executive Analytics &amp; Reports</span>
+        </nav>
+        <div class="flex items-center gap-gutter-sm">
+          <select aria-label="Organization or facility selector" class="h-8 pl-2.5 pr-7 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md">
+            <option>Global Operations (All 4 Sites)</option><option>Stuttgart Plant (DE-01)</option><option>Austin Fab (US-02)</option><option>Penang Assembly (MY-03)</option><option>Monterrey Plant (MX-04)</option>
+          </select>
+          <div class="relative hidden md:block">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-2.5 top-1/2 -translate-y-1/2">search</span>
+            <input type="search" placeholder="Search KPIs, reports..." class="h-8 w-52 pl-8 pr-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm">
+          </div>
+          <div class="relative">
+            <button id="notifBtn" type="button" aria-label="Open notifications" class="relative w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-headline-md">notifications</span>
+              <span class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-light-error text-light-on-error font-label text-label-sm flex items-center justify-center tabular-nums">4</span>
+            </button>
+            <div id="notifPanel" hidden class="absolute right-0 mt-2 w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg z-30">
+              <div class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between"><span class="font-title text-title-md">Executive Alerts</span><span class="font-label text-label-sm text-light-primary">4 Unread</span></div>
+              <div class="divide-y divide-light-outline-variant text-body-sm">
+                <div class="p-gutter-sm"><div class="flex justify-between"><span class="font-label text-status-healthy">Report Ready</span><span class="text-light-on-surface-variant">10m ago</span></div><p class="mt-0.5">RPT-2026-Q4 Executive Operations Summary compiled.</p></div>
+                <div class="p-gutter-sm"><div class="flex justify-between"><span class="font-label text-status-risk">Risk Threshold</span><span class="text-light-on-surface-variant">45m ago</span></div><p class="mt-0.5">Stuttgart IGBT buffer below 10-day coverage target.</p></div>
+              </div>
+            </div>
+          </div>
+          <button type="button" aria-label="Help documentation" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container"><span class="material-symbols-outlined text-headline-md">help</span></button>
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md flex items-center justify-center">MV</div>
+            <div class="hidden lg:block leading-tight"><div class="font-label text-label-md text-light-on-surface">Marcus Vance</div><div class="font-body text-body-sm text-light-on-surface-variant">VP Global Operations</div></div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-page-margin space-y-section max-w-[1440px] w-full mx-auto">
+        <!-- Page Header -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Executive Analytics &amp; Reports</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Cross-module operational intelligence, executive KPIs, scheduled reporting, and customer-facing summaries.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-open-modal="customerSummaryModal" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md">share</span><span>Customer Project Summary</span></button>
+            <button type="button" data-open-modal="generateReportModal" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95"><span class="material-symbols-outlined text-title-md">summarize</span><span>Generate Report</span></button>
+          </div>
+        </div>
+
+        <!-- 6 Executive KPI Cards -->
+        <section class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between"><h2 class="font-label text-label-md text-light-on-surface-variant">Total Active Projects</h2><span class="material-symbols-outlined text-title-md text-light-primary">folder_managed</span></div>
+            <div class="flex items-baseline justify-between"><span class="font-display text-display-md tabular-nums">24</span><span class="text-body-sm text-status-healthy">18 On Track</span></div>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between"><h2 class="font-label text-label-md text-light-on-surface-variant">Production Efficiency</h2><span class="w-2.5 h-2.5 rounded-full bg-status-healthy"></span></div>
+            <div class="flex items-baseline justify-between"><span class="font-display text-display-md tabular-nums">91.4%</span><span class="text-body-sm text-status-healthy">+2.1% OEE</span></div>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between"><h2 class="font-label text-label-md text-light-on-surface-variant">Quality Performance</h2><span class="w-2.5 h-2.5 rounded-full bg-status-healthy"></span></div>
+            <div class="flex items-baseline justify-between"><span class="font-display text-display-md tabular-nums">98.6%</span><span class="text-body-sm text-light-on-surface-variant">FPY Rate</span></div>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between"><h2 class="font-label text-label-md text-light-on-surface-variant">Inventory Availability</h2><span class="w-2.5 h-2.5 rounded-full bg-status-healthy"></span></div>
+            <div class="flex items-baseline justify-between"><span class="font-display text-display-md tabular-nums">96.2%</span><span class="text-body-sm text-status-risk">19 Low SKU</span></div>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between"><h2 class="font-label text-label-md text-light-on-surface-variant">On-Time Delivery</h2><span class="w-2.5 h-2.5 rounded-full bg-status-healthy"></span></div>
+            <div class="flex items-baseline justify-between"><span class="font-display text-display-md tabular-nums">94.2%</span><span class="text-body-sm text-status-healthy">+1.4% MoM</span></div>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between"><h2 class="font-label text-label-md text-light-on-surface-variant">Customer Service Perf.</h2><span class="w-2.5 h-2.5 rounded-full bg-status-healthy"></span></div>
+            <div class="flex items-baseline justify-between"><span class="font-display text-display-md tabular-nums">95.8%</span><span class="text-body-sm text-light-on-surface-variant">4.2d MTTR</span></div>
+          </article>
+        </section>
+
+        <!-- Cross-Module Analytics Grid (8 Charts) -->
+        <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-md">
+          <!-- 1. Project Progress & Health -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">Project Progress &amp; Health</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">24 active programs</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="Project health breakdown">
+              <g font-family="Inter, sans-serif" font-size="11" fill="#475569">
+                <text x="0" y="24">On Track</text><rect x="74" y="13" width="140" height="14" rx="3" fill="#15803D"></rect><text x="222" y="24" fill="#0F172A" font-weight="600">18</text>
+                <text x="0" y="56">At Risk</text><rect x="74" y="45" width="42" height="14" rx="3" fill="#B45309"></rect><text x="124" y="56" fill="#0F172A" font-weight="600">4</text>
+                <text x="0" y="88">Delayed</text><rect x="74" y="77" width="22" height="14" rx="3" fill="#B91C1C"></rect><text x="104" y="88" fill="#B91C1C" font-weight="600">2</text>
+              </g>
+            </svg>
+          </article>
+
+          <!-- 2. Production Output Trends -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">Production Output Trends</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">Units/wk (K) across 4 plants</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="Production output trend line">
+              <line x1="16" y1="95" x2="248" y2="95" stroke="#CBD5E1"></line>
+              <polyline fill="none" stroke="#2563EB" stroke-width="2.5" points="22,76 66,64 110,68 154,48 198,38 242,26"></polyline>
+              <g fill="#2563EB"><circle cx="22" cy="76" r="3"></circle><circle cx="66" cy="64" r="3"></circle><circle cx="110" cy="68" r="3"></circle><circle cx="154" cy="48" r="3"></circle><circle cx="198" cy="38" r="3"></circle><circle cx="242" cy="26" r="3"></circle></g>
+              <g font-family="Inter, sans-serif" font-size="10" fill="#475569" text-anchor="middle"><text x="22" y="110">W46</text><text x="110" y="110">W48</text><text x="198" y="110">W50</text><text x="242" y="110">W51</text></g>
+            </svg>
+          </article>
+
+          <!-- 3. Quality Defect Trends -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">Quality Defect Trends</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">PPM defect rate (6 mo)</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="Quality defect trend">
+              <line x1="16" y1="95" x2="248" y2="95" stroke="#CBD5E1"></line>
+              <polyline fill="none" stroke="#15803D" stroke-width="2.5" points="22,30 66,38 110,46 154,54 198,66 242,74"></polyline>
+              <g fill="#15803D"><circle cx="22" cy="30" r="3"></circle><circle cx="66" cy="38" r="3"></circle><circle cx="110" cy="46" r="3"></circle><circle cx="154" cy="54" r="3"></circle><circle cx="198" cy="66" r="3"></circle><circle cx="242" cy="74" r="3"></circle></g>
+              <g font-family="Inter, sans-serif" font-size="10" fill="#475569" text-anchor="middle"><text x="22" y="110">Jul</text><text x="110" y="110">Sep</text><text x="198" y="110">Nov</text><text x="242" y="110">Dec</text></g>
+            </svg>
+          </article>
+
+          <!-- 4. Supplier Performance -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">Supplier Performance</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">Tier-1 OTIF score (%)</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="Supplier OTIF bars">
+              <g font-family="Inter, sans-serif" font-size="10" fill="#475569">
+                <text x="0" y="22">Infineon</text><rect x="64" y="12" width="160" height="12" rx="2" fill="#2563EB"></rect><text x="230" y="22" fill="#0F172A">96%</text>
+                <text x="0" y="48">Bosch</text><rect x="64" y="38" width="152" height="12" rx="2" fill="#2563EB"></rect><text x="222" y="48" fill="#0F172A">93%</text>
+                <text x="0" y="74">TDK</text><rect x="64" y="64" width="144" height="12" rx="2" fill="#15803D"></rect><text x="214" y="74" fill="#0F172A">91%</text>
+                <text x="0" y="100">NXP</text><rect x="64" y="90" width="128" height="12" rx="2" fill="#B45309"></rect><text x="198" y="100" fill="#B45309">84%</text>
+              </g>
+            </svg>
+          </article>
+
+          <!-- 5. Inventory Distribution -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">Inventory Distribution</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">$18.4M across 4 sites</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="Inventory distribution by plant">
+              <rect x="24" y="24" width="36" height="71" rx="2" fill="#2563EB"></rect><rect x="82" y="36" width="36" height="59" rx="2" fill="#2563EB"></rect>
+              <rect x="140" y="48" width="36" height="47" rx="2" fill="#15803D"></rect><rect x="198" y="58" width="36" height="37" rx="2" fill="#B45309"></rect>
+              <g font-family="Inter, sans-serif" font-size="10" fill="#475569" text-anchor="middle"><text x="42" y="110">DE-01</text><text x="100" y="110">US-02</text><text x="158" y="110">MY-03</text><text x="216" y="110">MX-04</text></g>
+            </svg>
+          </article>
+
+          <!-- 6. Shipment Delivery Performance -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">Shipment Delivery Perf.</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">On-time vs delayed (MTD)</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="Shipment delivery performance">
+              <rect x="20" y="34" width="188" height="22" rx="3" fill="#15803D"></rect>
+              <rect x="210" y="34" width="30" height="22" rx="3" fill="#B91C1C"></rect>
+              <g font-family="Inter, sans-serif" font-size="11" fill="#0F172A">
+                <text x="20" y="78" font-weight="600">94.2% On-Time (243)</text>
+                <text x="20" y="96" fill="#B91C1C">5.8% Delayed (15)</text>
+              </g>
+            </svg>
+          </article>
+
+          <!-- 7. RMA & Repair Performance -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">RMA &amp; Repair Performance</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">Avg turnaround (days)</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="RMA turnaround trend">
+              <line x1="16" y1="95" x2="248" y2="95" stroke="#CBD5E1"></line>
+              <polyline fill="none" stroke="#2563EB" stroke-width="2.5" points="22,34 66,40 110,44 154,56 198,64 242,72"></polyline>
+              <text x="242" y="64" font-family="Inter, sans-serif" font-size="10" fill="#15803D" text-anchor="end" font-weight="600">4.2d</text>
+              <g font-family="Inter, sans-serif" font-size="10" fill="#475569" text-anchor="middle"><text x="22" y="110">Jul</text><text x="110" y="110">Sep</text><text x="198" y="110">Nov</text><text x="242" y="110">Dec</text></g>
+            </svg>
+          </article>
+
+          <!-- 8. Warranty Claim Trends -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface">Warranty Claim Trends</h2>
+            <p class="text-body-sm text-light-on-surface-variant mb-2">Monthly claim value ($K)</p>
+            <svg viewBox="0 0 260 120" class="w-full h-28" role="img" aria-label="Warranty claim value trend">
+              <rect x="24" y="48" width="24" height="47" rx="2" fill="#2563EB"></rect><rect x="64" y="38" width="24" height="57" rx="2" fill="#2563EB"></rect>
+              <rect x="104" y="54" width="24" height="41" rx="2" fill="#2563EB"></rect><rect x="144" y="32" width="24" height="63" rx="2" fill="#B45309"></rect>
+              <rect x="184" y="44" width="24" height="51" rx="2" fill="#2563EB"></rect><rect x="224" y="40" width="24" height="55" rx="2" fill="#15803D"></rect>
+              <g font-family="Inter, sans-serif" font-size="10" fill="#475569" text-anchor="middle"><text x="36" y="110">Jul</text><text x="116" y="110">Sep</text><text x="196" y="110">Nov</text><text x="236" y="110">Dec</text></g>
+            </svg>
+          </article>
+        </section>
+
+        <!-- Executive Insights & Business Alerts -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <div class="flex items-center justify-between mb-2"><h2 class="font-title text-title-md">Critical Business Alerts</h2><span class="px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">2 Active</span></div>
+            <ul class="divide-y divide-light-outline-variant text-body-sm">
+              <li class="py-2"><div class="font-medium text-status-delayed">Stuttgart SiC IGBT Buffer &lt; 10 Days</div><p class="text-light-on-surface-variant">Impacts 800V Inverter Line 2 &amp; RMA-2026-8841.</p></li>
+              <li class="py-2"><div class="font-medium text-status-risk">Monterrey Line 4 OEE Variance (-3.2%)</div><p class="text-light-on-surface-variant">Scheduled spindle calibration on 2026-12-22.</p></li>
+            </ul>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <div class="flex items-center justify-between mb-2"><h2 class="font-title text-title-md">Performance Highlights</h2><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Q4</span></div>
+            <ul class="divide-y divide-light-outline-variant text-body-sm">
+              <li class="py-2"><div class="font-medium text-light-on-surface">Austin Fab FPY Reached 99.1%</div><p class="text-light-on-surface-variant">Highest quarterly yield since automated AOI rollout.</p></li>
+              <li class="py-2"><div class="font-medium text-light-on-surface">After-Sales MTTR Improved 12.5%</div><p class="text-light-on-surface-variant">Average repair turnaround reduced from 4.8d to 4.2d.</p></li>
+            </ul>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <div class="flex items-center justify-between mb-2"><h2 class="font-title text-title-md">Operational Risks &amp; Opportunities</h2><span class="font-label text-label-sm text-light-primary">Actionable</span></div>
+            <ul class="divide-y divide-light-outline-variant text-body-sm">
+              <li class="py-2"><div class="font-medium text-light-on-surface">Dual-Source NXP Gate Drivers</div><p class="text-light-on-surface-variant">Qualify Penang backup supplier to lift OTIF from 84% to 95%.</p></li>
+              <li class="py-2"><div class="font-medium text-light-on-surface">Predictive Warranty Analytics</div><p class="text-light-on-surface-variant">Early CAN-FD telemetry alerts projected to cut claims by $45K/qtr.</p></li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Report Management Table -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm space-y-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Report Management</h2>
+              <p class="text-body-sm text-light-on-surface-variant">Executive, quality, supply chain, and customer-facing compliance reports.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <div class="relative">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-2.5 top-1/2 -translate-y-1/2">search</span>
+                <input id="rptSearch" type="search" placeholder="Search report ID or name..." class="h-8 w-56 pl-8 pr-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm">
+              </div>
+              <select id="rptCatFilter" aria-label="Filter reports by category" class="h-8 pl-2.5 pr-7 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm">
+                <option value="all">All Categories</option>
+                <option value="Executive">Executive</option>
+                <option value="Production">Production</option>
+                <option value="Quality">Quality</option>
+                <option value="Supply Chain">Supply Chain</option>
+                <option value="After-Sales">After-Sales</option>
+              </select>
+              <input type="date" aria-label="Filter by date" value="2026-12-01" class="h-8 px-2.5 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm">
+              <button type="button" id="exportCsvBtn" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md">download</span><span>Export CSV</span></button>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto border border-light-outline-variant rounded">
+            <table class="w-full text-left border-collapse text-body-sm">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-sm text-light-on-surface-variant uppercase">
+                <tr>
+                  <th class="py-2.5 px-3">Report ID</th>
+                  <th class="py-2.5 px-3">Report Name</th>
+                  <th class="py-2.5 px-3">Report Category</th>
+                  <th class="py-2.5 px-3">Generated By</th>
+                  <th class="py-2.5 px-3">Generation Date</th>
+                  <th class="py-2.5 px-3">Report Status</th>
+                  <th class="py-2.5 px-3 text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="rptTableBody" class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low" data-cat="Executive">
+                  <td class="py-2.5 px-3 font-mono text-mono-md font-medium">RPT-2026-Q4</td>
+                  <td class="py-2.5 px-3 font-medium">Q4 Global Manufacturing Excellence Summary</td>
+                  <td class="py-2.5 px-3">Executive</td>
+                  <td class="py-2.5 px-3">Marcus Vance</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026-12-21</td>
+                  <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Ready</span></td>
+                  <td class="py-2.5 px-3 text-right whitespace-nowrap"><button type="button" data-download-rpt="RPT-2026-Q4" class="text-light-primary hover:underline font-label text-label-sm">Download Report</button></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low" data-cat="Quality">
+                  <td class="py-2.5 px-3 font-mono text-mono-md font-medium">RPT-2026-882</td>
+                  <td class="py-2.5 px-3 font-medium">IATF 16949 &amp; CAPA Closure Audit Digest</td>
+                  <td class="py-2.5 px-3">Quality</td>
+                  <td class="py-2.5 px-3">S. Lindqvist</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026-12-19</td>
+                  <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Ready</span></td>
+                  <td class="py-2.5 px-3 text-right whitespace-nowrap"><button type="button" data-download-rpt="RPT-2026-882" class="text-light-primary hover:underline font-label text-label-sm">Download Report</button></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low" data-cat="Supply Chain">
+                  <td class="py-2.5 px-3 font-mono text-mono-md font-medium">RPT-2026-879</td>
+                  <td class="py-2.5 px-3 font-medium">Tier-1 Supplier OTIF &amp; Lead-Time Variance</td>
+                  <td class="py-2.5 px-3">Supply Chain</td>
+                  <td class="py-2.5 px-3">C. Moreau</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026-12-18</td>
+                  <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Ready</span></td>
+                  <td class="py-2.5 px-3 text-right whitespace-nowrap"><button type="button" data-download-rpt="RPT-2026-879" class="text-light-primary hover:underline font-label text-label-sm">Download Report</button></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low" data-cat="After-Sales">
+                  <td class="py-2.5 px-3 font-mono text-mono-md font-medium">RPT-2026-875</td>
+                  <td class="py-2.5 px-3 font-medium">RMA Turnaround &amp; Warranty Cost Analysis</td>
+                  <td class="py-2.5 px-3">After-Sales</td>
+                  <td class="py-2.5 px-3">K. Weber</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026-12-16</td>
+                  <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded bg-status-risk-bg text-status-risk font-label text-label-sm">Compiling</span></td>
+                  <td class="py-2.5 px-3 text-right whitespace-nowrap"><button type="button" data-download-rpt="RPT-2026-875" class="text-light-primary hover:underline font-label text-label-sm">Download Report</button></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low" data-cat="Production">
+                  <td class="py-2.5 px-3 font-mono text-mono-md font-medium">RPT-2026-871</td>
+                  <td class="py-2.5 px-3 font-medium">Multi-Site OEE &amp; Capacity Utilization Report</td>
+                  <td class="py-2.5 px-3">Production</td>
+                  <td class="py-2.5 px-3">A. Patel</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026-12-14</td>
+                  <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Ready</span></td>
+                  <td class="py-2.5 px-3 text-right whitespace-nowrap"><button type="button" data-download-rpt="RPT-2026-871" class="text-light-primary hover:underline font-label text-label-sm">Download Report</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modals -->
+  <div id="generateReportModal" hidden class="fixed inset-0 bg-sidebar-navy/50 z-50 flex items-center justify-center p-4">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-xl w-full max-w-md">
+      <div class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between"><h3 class="font-title text-title-md">Generate Custom Report</h3><button type="button" data-close-modal class="text-light-on-surface-variant"><span class="material-symbols-outlined">close</span></button></div>
+      <form class="p-gutter-md space-y-3 text-body-sm" data-modal-form="Report RPT-2026-890 queued and will be ready in ~30 seconds.">
+        <label class="block"><span class="font-label text-label-sm text-light-on-surface-variant">Report Name</span><input type="text" required placeholder="December Global Operations Executive Brief" class="mt-1 w-full rounded border-light-outline-variant text-body-sm"></label>
+        <div class="grid grid-cols-2 gap-3">
+          <label class="block"><span class="font-label text-label-sm text-light-on-surface-variant">Category</span><select class="mt-1 w-full rounded border-light-outline-variant text-body-sm"><option>Executive</option><option>Production</option><option>Quality</option><option>Supply Chain</option><option>After-Sales</option></select></label>
+          <label class="block"><span class="font-label text-label-sm text-light-on-surface-variant">Format</span><select class="mt-1 w-full rounded border-light-outline-variant text-body-sm"><option>PDF Executive Brief</option><option>CSV Data Export</option><option>XLSX Workbook</option></select></label>
+        </div>
+        <div class="flex justify-end gap-2 pt-2"><button type="button" data-close-modal class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md">Cancel</button><button type="submit" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">Generate Report</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="customerSummaryModal" hidden class="fixed inset-0 bg-sidebar-navy/50 z-50 flex items-center justify-center p-4">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-xl w-full max-w-lg">
+      <div class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between"><h3 class="font-title text-title-md">Customer-Facing Project Summary</h3><button type="button" data-close-modal class="text-light-on-surface-variant"><span class="material-symbols-outlined">close</span></button></div>
+      <div class="p-gutter-md space-y-3 text-body-sm">
+        <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <div class="font-medium">Bosch Mobility — 800V Traction Inverter Program</div>
+          <div class="text-light-on-surface-variant mt-0.5">Overall Health: On Track (84% Complete) · Quality FPY: 99.1% · Next Milestone: PPAP Sign-off (2026-12-28)</div>
+        </div>
+        <p class="text-light-on-surface-variant">Shareable executive summary excludes internal cost margins and displays sanitized milestone, quality, and delivery metrics.</p>
+        <div class="flex justify-end gap-2"><button type="button" data-close-modal class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md">Close</button><button type="button" id="copySummaryBtn" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">Publish Customer Link</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" hidden class="fixed bottom-4 right-4 bg-sidebar-navy text-on-sidebar px-4 py-2.5 rounded shadow-lg text-body-sm z-50"></div>
+
+  <script>
+    (function () {
+      const notifBtn = document.getElementById('notifBtn');
+      const notifPanel = document.getElementById('notifPanel');
+      if (notifBtn && notifPanel) notifBtn.addEventListener('click', () => notifPanel.toggleAttribute('hidden'));
+
+      const rptSearch = document.getElementById('rptSearch');
+      const rptCatFilter = document.getElementById('rptCatFilter');
+      const rptRows = document.querySelectorAll('#rptTableBody tr');
+      function filterRpts() {
+        const q = (rptSearch.value || '').toLowerCase();
+        const c = rptCatFilter.value;
+        rptRows.forEach(r => {
+          const matchQ = !q || r.textContent.toLowerCase().includes(q);
+          const matchC = c === 'all' || r.getAttribute('data-cat') === c;
+          r.hidden = !(matchQ && matchC);
+        });
+      }
+      [rptSearch, rptCatFilter].forEach(el => el && el.addEventListener('input', filterRpts));
+
+      const toast = document.getElementById('toast');
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.removeAttribute('hidden');
+        setTimeout(() => toast.setAttribute('hidden', ''), 3200);
+      }
+      document.getElementById('exportCsvBtn').addEventListener('click', () => showToast('Exporting filtered report index to CSV...'));
+      document.getElementById('copySummaryBtn').addEventListener('click', () => {
+        document.getElementById('customerSummaryModal').setAttribute('hidden', '');
+        showToast('Customer-facing project summary link published.');
+      });
+      document.querySelectorAll('[data-download-rpt]').forEach(btn => {
+        btn.addEventListener('click', () => showToast('Downloading ' + btn.getAttribute('data-download-rpt') + '...'));
+      });
+      document.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const m = document.getElementById(btn.getAttribute('data-open-modal'));
+          if (m) m.removeAttribute('hidden');
+        });
+      });
+      document.querySelectorAll('[data-close-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const m = btn.closest('.fixed');
+          if (m) m.setAttribute('hidden', '');
+        });
+      });
+      document.querySelectorAll('[data-modal-form]').forEach(form => {
+        form.addEventListener('submit', e => {
+          e.preventDefault();
+          const m = form.closest('.fixed');
+          if (m) m.setAttribute('hidden', '');
+          showToast(form.getAttribute('data-modal-form'));
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

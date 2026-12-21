@@ -1,0 +1,476 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certification &amp; Document Library — FactoryIQ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="18407a855b2fc4f3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-navy': '#101B2D',
+        'sidebar-surface': '#1B2940',
+        'sidebar-border': '#25354E',
+        'on-sidebar': '#F1F5F9',
+        'on-sidebar-muted': '#94A3B8',
+        'status-healthy': '#15803D',
+        'status-healthy-bg': '#DCFCE7',
+        'on-status-healthy': '#EFF4F1',
+        'status-risk': '#B45309',
+        'status-risk-bg': '#FEF3C7',
+        'on-status-risk': '#F6F2EF',
+        'status-delayed': '#B91C1C',
+        'status-delayed-bg': '#FEE2E2',
+        'on-status-delayed': '#E6D3D3',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#0F766E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CCFBF1',
+        'light-on-tertiary-container': '#134E4A',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F4F6FA',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F4F6FA',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#101B2D',
+        'light-inverse-on-surface': '#F1F5F9',
+        'light-inverse-primary': '#93C5FD',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#5EEAD4',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#115E59',
+        'dark-on-tertiary-container': '#CCFBF1',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1320',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0B1320',
+        'dark-surface-dim': '#080E18',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#080E18',
+        'dark-surface-container-low': '#101B2D',
+        'dark-surface-container': '#172338',
+        'dark-surface-container-high': '#1E2D45',
+        'dark-surface-container-highest': '#283954',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#2563EB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="flex min-h-screen">
+    <!-- Persistent Dark Navy Sidebar -->
+    <aside class="w-60 shrink-0 bg-sidebar-navy text-on-sidebar flex flex-col border-r border-sidebar-border min-h-screen">
+      <div class="h-14 px-gutter-md flex items-center gap-gutter-sm border-b border-sidebar-border">
+        <div class="w-8 h-8 rounded bg-light-primary flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5 text-light-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01M9 12h.01M15 12h.01"></path>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="font-headline text-title-md text-on-sidebar leading-none">FactoryIQ</div>
+          <div class="font-body text-label-sm text-on-sidebar-muted mt-0.5">Manufacturing Portal</div>
+        </div>
+      </div>
+
+      <nav class="flex-1 py-gutter-md px-gutter-sm space-y-1 overflow-y-auto" aria-label="Primary Navigation">
+        <a href="../executive-project-dashboard/ExecutiveProjectDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../project-portfolio/ProjectPortfolio.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_managed</span>
+          <span>Programs &amp; Projects</span>
+        </a>
+        <a href="../production-operations-dashboard/ProductionOperationsDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">precision_manufacturing</span>
+          <span>Production</span>
+        </a>
+
+        <div>
+          <a href="../quality-management-dashboard/QualityManagementDashboard.html" class="flex items-center justify-between px-gutter-sm py-2 rounded bg-sidebar-surface text-on-sidebar font-label text-label-md border-l-2 border-light-primary">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">verified</span>
+              <span>Quality &amp; Compliance</span>
+            </span>
+          </a>
+          <div class="ml-7 mt-0.5 space-y-0.5 border-l border-sidebar-border pl-2">
+            <a href="../quality-management-dashboard/QualityManagementDashboard.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Quality Dashboard</a>
+            <a href="../ncr-management/NcrManagement.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">NCR Management</a>
+            <a href="../capa-workflow/CapaWorkflow.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">CAPA Workflow</a>
+            <a href="../certification-document-library/CertificationDocumentLibrary.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar font-medium bg-sidebar-surface/60">Certification Library</a>
+            <a href="../certification-expiry-renewal/CertificationExpiryRenewal.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Expiry &amp; Renewal</a>
+            <a href="../quality-analytics-spc/QualityAnalyticsSpc.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Quality Analytics &amp; SPC</a>
+            <a href="../audit-management/AuditManagement.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Audit Management</a>
+            <a href="../quality-issue-details/QualityIssueDetails.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Quality Issue Details</a>
+          </div>
+        </div>
+
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">local_shipping</span><span>Supply Chain</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">inventory_2</span><span>Inventory</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">support_agent</span><span>After-Sales Service</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">description</span><span>Documents &amp; Knowledge</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">bar_chart</span><span>Analytics &amp; Reports</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md"><span class="material-symbols-outlined text-title-md">settings</span><span>Settings</span></a>
+      </nav>
+
+      <div class="p-gutter-md border-t border-sidebar-border text-body-sm text-on-sidebar-muted">
+        <div class="flex items-center justify-between">
+          <span>QMS Sync</span>
+          <span class="inline-flex items-center gap-1.5 text-status-healthy-bg font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-status-healthy-bg"></span>Live</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <nav class="flex items-center gap-1.5 text-body-sm text-light-on-surface-variant" aria-label="Breadcrumb">
+          <span>FactoryIQ</span>
+          <span class="material-symbols-outlined text-body-md">chevron_right</span>
+          <span>Quality &amp; Compliance</span>
+          <span class="material-symbols-outlined text-body-md">chevron_right</span>
+          <span class="text-light-on-surface font-medium">Certification &amp; Document Library</span>
+        </nav>
+        <div class="flex items-center gap-gutter-sm">
+          <select aria-label="Organization or facility selector" class="h-8 pl-2.5 pr-7 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md">
+            <option>Global Operations (All 4 Sites)</option>
+            <option>Stuttgart Plant (DE-01)</option>
+            <option>Austin Fab (US-02)</option>
+            <option>Penang Assembly (MY-03)</option>
+            <option>Monterrey Plant (MX-04)</option>
+          </select>
+          <div class="relative hidden md:block">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-2.5 top-1/2 -translate-y-1/2">search</span>
+            <input type="search" placeholder="Search certificates..." class="h-8 w-52 pl-8 pr-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm">
+          </div>
+          <button type="button" aria-label="Open notifications" class="relative w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-headline-md">notifications</span>
+            <span class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-light-error text-light-on-error font-label text-label-sm flex items-center justify-center tabular-nums">4</span>
+          </button>
+          <button type="button" aria-label="Help documentation" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-headline-md">help</span>
+          </button>
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md flex items-center justify-center">MV</div>
+            <div class="hidden lg:block leading-tight">
+              <div class="font-label text-label-md text-light-on-surface">Marcus Vance</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">VP Global Operations</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-page-margin space-y-section max-w-[1440px] w-full mx-auto">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Certification &amp; Compliance Document Library</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Controlled repository for ISO, IATF, AS/EN, IRIS, NADCAP, FDA, and regional regulatory certificates.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <a href="../certification-expiry-renewal/CertificationExpiryRenewal.html" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md">event_upcoming</span>
+              <span>Expiry Tracker</span>
+            </a>
+            <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).showModal()" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95">
+              <span class="material-symbols-outlined text-title-md">add</span>
+              <span>Add Certification</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <section class="flex flex-wrap items-center gap-gutter-sm" aria-label="Certification Standard Filters">
+          <button type="button" onclick="filterCerts(&#39;all&#39;, this)" class="cert-tab px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">All Standards (7)</button>
+          <button type="button" onclick="filterCerts(&#39;ISO&#39;, this)" class="cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">ISO</button>
+          <button type="button" onclick="filterCerts(&#39;IATF&#39;, this)" class="cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">IATF</button>
+          <button type="button" onclick="filterCerts(&#39;AS/EN&#39;, this)" class="cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">AS/EN</button>
+          <button type="button" onclick="filterCerts(&#39;IRIS&#39;, this)" class="cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">IRIS</button>
+          <button type="button" onclick="filterCerts(&#39;NADCAP&#39;, this)" class="cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">NADCAP</button>
+          <button type="button" onclick="filterCerts(&#39;FDA&#39;, this)" class="cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">FDA</button>
+          <button type="button" onclick="filterCerts(&#39;Other&#39;, this)" class="cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">Other Compliance</button>
+        </section>
+
+        <!-- Certification Table -->
+        <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Certificate ID</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider">Certification Name</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Standard</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Manufacturing Site</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Issuing Authority</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Issue Date</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Expiry Date</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Owner</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Status</th>
+                  <th class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider text-right whitespace-nowrap">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="certTableBody" class="divide-y divide-light-outline-variant text-body-md">
+                <tr data-cat="IATF" class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary whitespace-nowrap">CERT-IATF-004</td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Automotive Quality Management System</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">IATF 16949:2016</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Monterrey (MX-04)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">TÜV SÜD</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2024-01-19</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-status-risk font-medium">2027-01-18</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">R. Mendoza</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="px-2 py-0.5 rounded bg-status-risk-bg text-status-risk font-label text-label-sm">Expiring Soon</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <button type="button" onclick="viewCert(&#39;CERT-IATF-004&#39;,&#39;Automotive Quality Management System&#39;,&#39;IATF 16949:2016&#39;,&#39;v4.2&#39;,&#39;Renewal Pending&#39;)" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary" aria-label="View certificate"><span class="material-symbols-outlined text-title-md">visibility</span></button>
+                    <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).showModal()" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Edit certificate"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                    <button type="button" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Download certificate"><span class="material-symbols-outlined text-title-md">download</span></button>
+                  </td>
+                </tr>
+                <tr data-cat="ISO" class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary whitespace-nowrap">CERT-ISO-001</td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Global Quality Management System</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">ISO 9001:2015</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Stuttgart (DE-01)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">DEKRA Certification</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2025-05-10</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface">2028-05-09</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">Dr. H. Richter</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Active</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <button type="button" onclick="viewCert(&#39;CERT-ISO-001&#39;,&#39;Global Quality Management System&#39;,&#39;ISO 9001:2015&#39;,&#39;v6.0&#39;,&#39;Active&#39;)" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary" aria-label="View certificate"><span class="material-symbols-outlined text-title-md">visibility</span></button>
+                    <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).showModal()" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Edit certificate"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                    <button type="button" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Download certificate"><span class="material-symbols-outlined text-title-md">download</span></button>
+                  </td>
+                </tr>
+                <tr data-cat="NADCAP" class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary whitespace-nowrap">CERT-NAD-011</td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Electronics Soldering &amp; Conformal Coat</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">NADCAP AC7120</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Austin (US-02)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">PRI / NADCAP</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2025-02-05</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface">2027-02-05</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">E. Lindqvist</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="px-2 py-0.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Renewal Pending</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <button type="button" onclick="viewCert(&#39;CERT-NAD-011&#39;,&#39;Electronics Soldering &amp; Conformal Coat&#39;,&#39;NADCAP AC7120&#39;,&#39;v3.1&#39;,&#39;Renewal Pending&#39;)" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary" aria-label="View certificate"><span class="material-symbols-outlined text-title-md">visibility</span></button>
+                    <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).showModal()" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Edit certificate"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                    <button type="button" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Download certificate"><span class="material-symbols-outlined text-title-md">download</span></button>
+                  </td>
+                </tr>
+                <tr data-cat="AS/EN" class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary whitespace-nowrap">CERT-AS-007</td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Aerospace Quality Management</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">AS9100D / EN9100</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Austin (US-02)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">BSI Group</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2024-09-01</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface">2027-08-31</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">E. Lindqvist</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Active</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <button type="button" onclick="viewCert(&#39;CERT-AS-007&#39;,&#39;Aerospace Quality Management&#39;,&#39;AS9100D / EN9100&#39;,&#39;v2.4&#39;,&#39;Active&#39;)" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary" aria-label="View certificate"><span class="material-symbols-outlined text-title-md">visibility</span></button>
+                    <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).showModal()" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Edit certificate"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                    <button type="button" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Download certificate"><span class="material-symbols-outlined text-title-md">download</span></button>
+                  </td>
+                </tr>
+                <tr data-cat="FDA" class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary whitespace-nowrap">CERT-FDA-019</td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Medical Device Establishment Registration</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">FDA 21 CFR 820</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Penang (MY-03)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">US FDA</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2025-11-15</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-status-delayed font-medium">2026-12-10</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">A. Lim</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">Expired</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <button type="button" onclick="viewCert(&#39;CERT-FDA-019&#39;,&#39;Medical Device Establishment Registration&#39;,&#39;FDA 21 CFR 820&#39;,&#39;v1.9&#39;,&#39;Expired&#39;)" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary" aria-label="View certificate"><span class="material-symbols-outlined text-title-md">visibility</span></button>
+                    <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).showModal()" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Edit certificate"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                    <button type="button" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Download certificate"><span class="material-symbols-outlined text-title-md">download</span></button>
+                  </td>
+                </tr>
+                <tr data-cat="IRIS" class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary whitespace-nowrap">CERT-IRIS-003</td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Rail Traction Electronics Quality Standard</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">IRIS ISO/TS 22163</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Stuttgart (DE-01)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Bureau Veritas</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2025-03-22</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface">2028-03-21</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap">Dr. H. Richter</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Active</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <button type="button" onclick="viewCert(&#39;CERT-IRIS-003&#39;,&#39;Rail Traction Electronics Quality Standard&#39;,&#39;IRIS ISO/TS 22163&#39;,&#39;v2.0&#39;,&#39;Active&#39;)" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary" aria-label="View certificate"><span class="material-symbols-outlined text-title-md">visibility</span></button>
+                    <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).showModal()" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Edit certificate"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                    <button type="button" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Download certificate"><span class="material-symbols-outlined text-title-md">download</span></button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Add / Edit Certification Modal -->
+  <dialog id="addCertModal" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl w-full max-w-lg p-0 backdrop:bg-sidebar-navy/40">
+    <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <h2 class="font-title text-title-md text-light-on-surface">Add / Update Certification</h2>
+      <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).close()" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container"><span class="material-symbols-outlined">close</span></button>
+    </header>
+    <div class="px-gutter-lg py-gutter-md space-y-gutter-md">
+      <div><label class="block font-label text-label-md mb-1">Certification Name</label><input type="text" placeholder="e.g., ISO 14001:2015 Environmental Management" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md"></div>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <div><label class="block font-label text-label-md mb-1">Standard Category</label><select class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md"><option>ISO</option><option>IATF</option><option>AS/EN</option><option>IRIS</option><option>NADCAP</option><option>FDA</option><option>Other</option></select></div>
+        <div><label class="block font-label text-label-md mb-1">Manufacturing Site</label><select class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md"><option>Stuttgart (DE-01)</option><option>Austin (US-02)</option><option>Penang (MY-03)</option><option>Monterrey (MX-04)</option></select></div>
+        <div><label class="block font-label text-label-md mb-1">Issue Date</label><input type="date" value="2026-12-01" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md"></div>
+        <div><label class="block font-label text-label-md mb-1">Expiry Date</label><input type="date" value="2029-11-30" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md"></div>
+      </div>
+    </div>
+    <footer class="flex justify-end gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant">
+      <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).close()" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg">Cancel</button>
+      <button type="button" onclick="document.getElementById(&#39;addCertModal&#39;).close()" class="px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">Save Certificate</button>
+    </footer>
+  </dialog>
+
+  <!-- View Certificate Metadata Modal -->
+  <dialog id="viewCertModal" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl w-full max-w-md p-0 backdrop:bg-sidebar-navy/40">
+    <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <h2 id="vcTitle" class="font-title text-title-md text-light-on-surface">Certificate Metadata</h2>
+      <button type="button" onclick="document.getElementById(&#39;viewCertModal&#39;).close()" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container"><span class="material-symbols-outlined">close</span></button>
+    </header>
+    <div class="px-gutter-lg py-gutter-md space-y-2 text-body-sm">
+      <div class="flex justify-between"><span class="text-light-on-surface-variant">Certificate ID</span><span id="vcId" class="font-mono text-light-primary">CERT-IATF-004</span></div>
+      <div class="flex justify-between"><span class="text-light-on-surface-variant">Standard</span><span id="vcStd" class="font-medium">IATF 16949:2016</span></div>
+      <div class="flex justify-between"><span class="text-light-on-surface-variant">Document Version</span><span id="vcVer" class="font-mono">v4.2</span></div>
+      <div class="flex justify-between"><span class="text-light-on-surface-variant">Renewal Status</span><span id="vcStatus" class="font-medium">Renewal Pending</span></div>
+    </div>
+    <footer class="flex justify-end gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant">
+      <button type="button" onclick="document.getElementById(&#39;viewCertModal&#39;).close()" class="px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">Close</button>
+    </footer>
+  </dialog>
+
+  <script>
+    function filterCerts(cat, btn) {
+      document.querySelectorAll('.cert-tab').forEach(b => {
+        b.className = 'cert-tab px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low';
+      });
+      btn.className = 'cert-tab px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md';
+      document.querySelectorAll('#certTableBody tr').forEach(tr => {
+        tr.hidden = cat !== 'all' && tr.dataset.cat !== cat;
+      });
+    }
+    function viewCert(id, name, std, ver, status) {
+      document.getElementById('vcTitle').textContent = name;
+      document.getElementById('vcId').textContent = id;
+      document.getElementById('vcStd').textContent = std;
+      document.getElementById('vcVer').textContent = ver;
+      document.getElementById('vcStatus').textContent = status;
+      document.getElementById('viewCertModal').showModal();
+    }
+  </script>
+
+
+</body></html>

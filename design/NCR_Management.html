@@ -1,0 +1,643 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NCR Management — FactoryIQ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="18407a855b2fc4f3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-navy': '#101B2D',
+        'sidebar-surface': '#1B2940',
+        'sidebar-border': '#25354E',
+        'on-sidebar': '#F1F5F9',
+        'on-sidebar-muted': '#94A3B8',
+        'status-healthy': '#15803D',
+        'status-healthy-bg': '#DCFCE7',
+        'on-status-healthy': '#EFF4F1',
+        'status-risk': '#B45309',
+        'status-risk-bg': '#FEF3C7',
+        'on-status-risk': '#F6F2EF',
+        'status-delayed': '#B91C1C',
+        'status-delayed-bg': '#FEE2E2',
+        'on-status-delayed': '#E6D3D3',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#0F766E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CCFBF1',
+        'light-on-tertiary-container': '#134E4A',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F4F6FA',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F4F6FA',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#101B2D',
+        'light-inverse-on-surface': '#F1F5F9',
+        'light-inverse-primary': '#93C5FD',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#5EEAD4',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#115E59',
+        'dark-on-tertiary-container': '#CCFBF1',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1320',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0B1320',
+        'dark-surface-dim': '#080E18',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#080E18',
+        'dark-surface-container-low': '#101B2D',
+        'dark-surface-container': '#172338',
+        'dark-surface-container-high': '#1E2D45',
+        'dark-surface-container-highest': '#283954',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#2563EB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="flex min-h-screen">
+    <!-- Persistent Dark Navy Sidebar -->
+    <aside class="w-60 shrink-0 bg-sidebar-navy text-on-sidebar flex flex-col border-r border-sidebar-border min-h-screen">
+      <div class="h-14 px-gutter-md flex items-center gap-gutter-sm border-b border-sidebar-border">
+        <div class="w-8 h-8 rounded bg-light-primary flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5 text-light-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01M9 12h.01M15 12h.01"></path>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="font-headline text-title-md text-on-sidebar leading-none">FactoryIQ</div>
+          <div class="font-body text-label-sm text-on-sidebar-muted mt-0.5">Manufacturing Portal</div>
+        </div>
+      </div>
+
+      <nav class="flex-1 py-gutter-md px-gutter-sm space-y-1 overflow-y-auto" aria-label="Primary Navigation">
+        <a href="../executive-project-dashboard/ExecutiveProjectDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../project-portfolio/ProjectPortfolio.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_managed</span>
+          <span>Programs &amp; Projects</span>
+        </a>
+        <a href="../production-operations-dashboard/ProductionOperationsDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">precision_manufacturing</span>
+          <span>Production</span>
+        </a>
+
+        <div>
+          <a href="../quality-management-dashboard/QualityManagementDashboard.html" class="flex items-center justify-between px-gutter-sm py-2 rounded bg-sidebar-surface text-on-sidebar font-label text-label-md border-l-2 border-light-primary">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">verified</span>
+              <span>Quality &amp; Compliance</span>
+            </span>
+          </a>
+          <div class="ml-7 mt-0.5 space-y-0.5 border-l border-sidebar-border pl-2">
+            <a href="../quality-management-dashboard/QualityManagementDashboard.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Quality Dashboard</a>
+            <a href="../ncr-management/NcrManagement.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar font-medium bg-sidebar-surface/60">NCR Management</a>
+            <a href="../capa-workflow/CapaWorkflow.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">CAPA Workflow</a>
+            <a href="../certification-document-library/CertificationDocumentLibrary.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Certification Library</a>
+            <a href="../certification-expiry-renewal/CertificationExpiryRenewal.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Expiry &amp; Renewal</a>
+            <a href="../quality-analytics-spc/QualityAnalyticsSpc.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Quality Analytics &amp; SPC</a>
+            <a href="../audit-management/AuditManagement.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Audit Management</a>
+            <a href="../quality-issue-details/QualityIssueDetails.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Quality Issue Details</a>
+          </div>
+        </div>
+
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+          <span>Supply Chain</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+          <span>Inventory</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+          <span>After-Sales Service</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+          <span>Documents &amp; Knowledge</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+          <span>Analytics &amp; Reports</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+
+      <div class="p-gutter-md border-t border-sidebar-border text-body-sm text-on-sidebar-muted">
+        <div class="flex items-center justify-between">
+          <span>QMS Sync</span>
+          <span class="inline-flex items-center gap-1.5 text-status-healthy-bg font-label text-label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-status-healthy-bg"></span>Live
+          </span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <nav class="flex items-center gap-1.5 text-body-sm text-light-on-surface-variant" aria-label="Breadcrumb">
+            <span>FactoryIQ</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+            <span>Quality &amp; Compliance</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+            <span class="text-light-on-surface font-medium">NCR Management</span>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <select aria-label="Organization or facility selector" class="h-8 pl-2.5 pr-7 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md focus:border-light-primary focus:ring-0">
+            <option>Global Operations (All 4 Sites)</option>
+            <option>Stuttgart Plant (DE-01)</option>
+            <option>Austin Fab (US-02)</option>
+            <option>Penang Assembly (MY-03)</option>
+            <option>Monterrey Plant (MX-04)</option>
+          </select>
+
+          <div class="relative hidden md:block">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-2.5 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search NCRs, CAPAs, certs..." class="h-8 w-56 pl-8 pr-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:bg-light-surface-container-lowest focus:ring-0">
+          </div>
+
+          <button type="button" aria-label="Open notifications" class="relative w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">notifications</span>
+            <span class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-light-error text-light-on-error font-label text-label-sm flex items-center justify-center tabular-nums">4</span>
+          </button>
+
+          <button type="button" aria-label="Help documentation" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">help</span>
+          </button>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md flex items-center justify-center">MV</div>
+            <div class="hidden lg:block leading-tight">
+              <div class="font-label text-label-md text-light-on-surface">Marcus Vance</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">VP Global Operations</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="flex-1 p-page-margin space-y-section max-w-[1440px] w-full mx-auto">
+        <!-- Page Title Row -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Non-Conformance Report (NCR) Management</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Log, contain, and resolve product and process non-conformances across global manufacturing lines.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button id="exportNcrBtn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Export Register</span>
+            </button>
+            <button id="openCreateNcrBtn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg">Create NCR</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter & Search Bar -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="relative flex-1 min-w-[240px] max-w-md">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+              <input id="ncrSearch" type="search" placeholder="Search by NCR ID, issue title, or owner..." class="w-full h-9 pl-9 pr-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:bg-light-surface-container-lowest focus:ring-0">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <select id="severityFilter" aria-label="Filter by severity" class="h-9 pl-3 pr-8 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option value="all">All Severities</option>
+                <option value="Critical">Critical</option>
+                <option value="Major">Major</option>
+                <option value="Minor">Minor</option>
+              </select>
+              <select id="statusFilter" aria-label="Filter by status" class="h-9 pl-3 pr-8 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option value="all">All Statuses</option>
+                <option value="Open">Open</option>
+                <option value="Containment">In Containment</option>
+                <option value="CAPA Linked">CAPA Linked</option>
+                <option value="Resolved">Resolved</option>
+              </select>
+              <select id="siteFilter" aria-label="Filter by manufacturing site" class="h-9 pl-3 pr-8 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option value="all">All Sites</option>
+                <option value="Stuttgart (DE-01)">Stuttgart (DE-01)</option>
+                <option value="Austin (US-02)">Austin (US-02)</option>
+                <option value="Penang (MY-03)">Penang (MY-03)</option>
+                <option value="Monterrey (MX-04)">Monterrey (MX-04)</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- NCR Data Table -->
+        <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">NCR ID</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider">Issue Title</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Site</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Line</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Defect Category</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Severity</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Reported By</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Reported Date</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Assigned Owner</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Status</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant font-label text-label-sm uppercase tracking-wider text-right whitespace-nowrap">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="ncrTableBody" class="divide-y divide-light-outline-variant text-body-md">
+                <tr data-severity="Critical" data-status="CAPA Linked" data-site="Stuttgart (DE-01)" class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><a href="../quality-issue-details/QualityIssueDetails.html" class="font-mono text-mono-md text-light-primary hover:underline">NCR-2026-0142</a></td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">BGA Voiding &gt; 25% on 800V SiC Inverter Gate Driver</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Stuttgart (DE-01)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap font-mono text-mono-md text-light-on-surface">SMT A-02</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Solder Reflow</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">Critical</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">K. Weber</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2026-12-19</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface">Dr. H. Richter</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center px-2 py-0.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm">CAPA Linked</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <div class="inline-flex items-center gap-1">
+                      <a href="../quality-issue-details/QualityIssueDetails.html" aria-label="View NCR details" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary"><span class="material-symbols-outlined text-title-md">visibility</span></a>
+                      <button type="button" onclick="openEditModal(&#39;NCR-2026-0142&#39;,&#39;BGA Voiding &gt; 25% on 800V SiC Inverter Gate Driver&#39;,&#39;Stuttgart (DE-01)&#39;,&#39;Critical&#39;)" aria-label="Edit NCR" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                      <button type="button" onclick="resolveRow(this)" aria-label="Resolve issue" class="p-1.5 rounded text-light-on-surface-variant hover:bg-status-healthy-bg hover:text-status-healthy"><span class="material-symbols-outlined text-title-md">check_circle</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-severity="Major" data-status="Containment" data-site="Penang (MY-03)" class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><a href="../quality-issue-details/QualityIssueDetails.html" class="font-mono text-mono-md text-light-primary hover:underline">NCR-2026-0139</a></td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Conformal coating thickness below 35μm spec</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Penang (MY-03)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap font-mono text-mono-md text-light-on-surface">Coat C-01</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Coating &amp; Seal</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-status-risk-bg text-status-risk font-label text-label-sm">Major</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">S. Tan</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2026-12-18</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface">A. Lim</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center px-2 py-0.5 rounded bg-status-risk-bg text-status-risk font-label text-label-sm">In Containment</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <div class="inline-flex items-center gap-1">
+                      <a href="../quality-issue-details/QualityIssueDetails.html" aria-label="View NCR details" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary"><span class="material-symbols-outlined text-title-md">visibility</span></a>
+                      <button type="button" onclick="openEditModal(&#39;NCR-2026-0139&#39;,&#39;Conformal coating thickness below 35um spec&#39;,&#39;Penang (MY-03)&#39;,&#39;Major&#39;)" aria-label="Edit NCR" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                      <button type="button" onclick="resolveRow(this)" aria-label="Resolve issue" class="p-1.5 rounded text-light-on-surface-variant hover:bg-status-healthy-bg hover:text-status-healthy"><span class="material-symbols-outlined text-title-md">check_circle</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-severity="Critical" data-status="Open" data-site="Monterrey (MX-04)" class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><a href="../quality-issue-details/QualityIssueDetails.html" class="font-mono text-mono-md text-light-primary hover:underline">NCR-2026-0137</a></td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Busbar torque driver out-of-spec under 14.2 Nm</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Monterrey (MX-04)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap font-mono text-mono-md text-light-on-surface">Line M-04</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Fastening</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">Critical</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">L. Garza</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2026-12-17</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface">R. Mendoza</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">Open</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <div class="inline-flex items-center gap-1">
+                      <a href="../quality-issue-details/QualityIssueDetails.html" aria-label="View NCR details" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary"><span class="material-symbols-outlined text-title-md">visibility</span></a>
+                      <button type="button" onclick="openEditModal(&#39;NCR-2026-0137&#39;,&#39;Busbar torque driver out-of-spec under 14.2 Nm&#39;,&#39;Monterrey (MX-04)&#39;,&#39;Critical&#39;)" aria-label="Edit NCR" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                      <button type="button" onclick="resolveRow(this)" aria-label="Resolve issue" class="p-1.5 rounded text-light-on-surface-variant hover:bg-status-healthy-bg hover:text-status-healthy"><span class="material-symbols-outlined text-title-md">check_circle</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-severity="Minor" data-status="Resolved" data-site="Austin (US-02)" class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><a href="../quality-issue-details/QualityIssueDetails.html" class="font-mono text-mono-md text-light-primary hover:underline">NCR-2026-0134</a></td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">Laser barcode contrast below Grade B on housing</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Austin (US-02)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap font-mono text-mono-md text-light-on-surface">Pack B-01</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Traceability</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Minor</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">D. Brooks</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2026-12-15</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface">E. Lindqvist</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Resolved</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <div class="inline-flex items-center gap-1">
+                      <a href="../quality-issue-details/QualityIssueDetails.html" aria-label="View NCR details" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary"><span class="material-symbols-outlined text-title-md">visibility</span></a>
+                      <button type="button" onclick="openEditModal(&#39;NCR-2026-0134&#39;,&#39;Laser barcode contrast below Grade B on housing&#39;,&#39;Austin (US-02)&#39;,&#39;Minor&#39;)" aria-label="Edit NCR" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                      <button type="button" onclick="resolveRow(this)" aria-label="Resolve issue" class="p-1.5 rounded text-status-healthy"><span class="material-symbols-outlined text-title-md">check_circle</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-severity="Major" data-status="CAPA Linked" data-site="Stuttgart (DE-01)" class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><a href="../quality-issue-details/QualityIssueDetails.html" class="font-mono text-mono-md text-light-primary hover:underline">NCR-2026-0131</a></td>
+                  <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">AOI solder bridge rate 1.4% on 0402 resistor array</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">Stuttgart (DE-01)</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap font-mono text-mono-md text-light-on-surface">SMT A-01</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">SMT Placement</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-status-risk-bg text-status-risk font-label text-label-sm">Major</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">M. Bauer</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">2026-12-14</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface">Dr. H. Richter</td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center px-2 py-0.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm">CAPA Linked</span></td>
+                  <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right">
+                    <div class="inline-flex items-center gap-1">
+                      <a href="../quality-issue-details/QualityIssueDetails.html" aria-label="View NCR details" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary"><span class="material-symbols-outlined text-title-md">visibility</span></a>
+                      <button type="button" onclick="openEditModal(&#39;NCR-2026-0131&#39;,&#39;AOI solder bridge rate 1.4% on 0402 resistor array&#39;,&#39;Stuttgart (DE-01)&#39;,&#39;Major&#39;)" aria-label="Edit NCR" class="p-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface"><span class="material-symbols-outlined text-title-md">edit</span></button>
+                      <button type="button" onclick="resolveRow(this)" aria-label="Resolve issue" class="p-1.5 rounded text-light-on-surface-variant hover:bg-status-healthy-bg hover:text-status-healthy"><span class="material-symbols-outlined text-title-md">check_circle</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Pagination Footer -->
+          <div class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between text-body-sm text-light-on-surface-variant">
+            <span class="tabular-nums">Showing <strong class="text-light-on-surface">1–5</strong> of <strong class="text-light-on-surface">24</strong> active NCR records</span>
+            <div class="flex items-center gap-1">
+              <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container">Previous</button>
+              <button type="button" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary font-medium tabular-nums">1</button>
+              <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container tabular-nums">2</button>
+              <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container tabular-nums">3</button>
+              <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">Next</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Create / Edit NCR Modal -->
+  <dialog id="ncrModal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="ncrModalTitle" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl w-full max-w-2xl p-0 backdrop:bg-sidebar-navy/40">
+    <header class="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <div>
+        <h2 id="ncrModalTitle" class="font-title text-title-md text-light-on-surface">Create Non-Conformance Report (NCR)</h2>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Log defect details, immediate containment, and assign quality engineering ownership.</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;ncrModal&#39;).close()" aria-label="Close dialog" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="ncrForm" class="px-gutter-lg py-gutter-md space-y-gutter-md max-h-[70vh] overflow-y-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+        <div class="md:col-span-2">
+          <label for="ncrTitle" class="block font-label text-label-md text-light-on-surface mb-1">Issue Title</label>
+          <input id="ncrTitle" type="text" required placeholder="e.g., Delamination observed on IGBT module substrate" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+        </div>
+        <div class="md:col-span-2">
+          <label for="ncrDesc" class="block font-label text-label-md text-light-on-surface mb-1">Description</label>
+          <textarea id="ncrDesc" rows="2" placeholder="Describe failure mode, affected lot/work order, and inspection method..." class="w-full p-2.5 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0"></textarea>
+        </div>
+        <div>
+          <label for="ncrSite" class="block font-label text-label-md text-light-on-surface mb-1">Manufacturing Site</label>
+          <select id="ncrSite" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+            <option>Stuttgart (DE-01)</option>
+            <option>Austin (US-02)</option>
+            <option>Penang (MY-03)</option>
+            <option>Monterrey (MX-04)</option>
+          </select>
+        </div>
+        <div>
+          <label for="ncrLine" class="block font-label text-label-md text-light-on-surface mb-1">Production Line</label>
+          <input id="ncrLine" type="text" value="SMT A-02" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+        </div>
+        <div>
+          <label for="ncrCategory" class="block font-label text-label-md text-light-on-surface mb-1">Defect Category</label>
+          <select id="ncrCategory" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+            <option>Solder Reflow</option>
+            <option>SMT Placement</option>
+            <option>Fastening / Torque</option>
+            <option>Coating &amp; Seal</option>
+            <option>Traceability</option>
+          </select>
+        </div>
+        <div>
+          <label for="ncrSeverity" class="block font-label text-label-md text-light-on-surface mb-1">Severity</label>
+          <select id="ncrSeverity" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+            <option>Critical</option>
+            <option>Major</option>
+            <option>Minor</option>
+          </select>
+        </div>
+        <div>
+          <label for="ncrReporter" class="block font-label text-label-md text-light-on-surface mb-1">Reported By</label>
+          <input id="ncrReporter" type="text" value="K. Weber" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+        </div>
+        <div>
+          <label for="ncrOwner" class="block font-label text-label-md text-light-on-surface mb-1">Assigned Owner</label>
+          <input id="ncrOwner" type="text" value="Dr. H. Richter" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+        </div>
+        <div>
+          <label for="ncrDate" class="block font-label text-label-md text-light-on-surface mb-1">Detection Date</label>
+          <input id="ncrDate" type="date" value="2026-12-21" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+        </div>
+        <div>
+          <label for="ncrContainment" class="block font-label text-label-md text-light-on-surface mb-1">Immediate Containment Action</label>
+          <input id="ncrContainment" type="text" placeholder="Quarantine affected lot &amp; 100% X-ray screen" class="w-full h-9 px-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-md focus:border-light-primary focus:ring-0">
+        </div>
+        <div class="md:col-span-2">
+          <span class="block font-label text-label-md text-light-on-surface mb-1">Photo / Evidence Attachment</span>
+          <div class="border border-dashed border-light-outline-variant rounded-md p-gutter-md bg-light-surface-container-low flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">upload_file</span>
+              <span>Attach X-Ray, AOI capture, or inspection sheet (PNG, PDF)</span>
+            </div>
+            <button type="button" class="px-3 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-on-surface hover:bg-light-surface-container">Browse Files</button>
+          </div>
+        </div>
+      </div>
+    </form>
+    <footer class="flex items-center justify-end gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant">
+      <button type="button" onclick="document.getElementById(&#39;ncrModal&#39;).close()" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg">Cancel</button>
+      <button type="button" id="saveNcrBtn" class="px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">Submit NCR</button>
+    </footer>
+  </dialog>
+
+  <script>
+    const modal = document.getElementById('ncrModal');
+    const modalTitle = document.getElementById('ncrModalTitle');
+    document.getElementById('openCreateNcrBtn').addEventListener('click', () => {
+      modalTitle.textContent = 'Create Non-Conformance Report (NCR)';
+      document.getElementById('ncrForm').reset();
+      modal.showModal();
+    });
+
+    function openEditModal(id, title, site, sev) {
+      modalTitle.textContent = 'Edit ' + id;
+      document.getElementById('ncrTitle').value = title;
+      document.getElementById('ncrSite').value = site;
+      document.getElementById('ncrSeverity').value = sev;
+      modal.showModal();
+    }
+
+    document.getElementById('saveNcrBtn').addEventListener('click', () => {
+      const title = document.getElementById('ncrTitle').value.trim();
+      if (!title) return;
+      const site = document.getElementById('ncrSite').value;
+      const line = document.getElementById('ncrLine').value || 'SMT A-02';
+      const cat = document.getElementById('ncrCategory').value;
+      const sev = document.getElementById('ncrSeverity').value;
+      const rep = document.getElementById('ncrReporter').value || 'K. Weber';
+      const owner = document.getElementById('ncrOwner').value || 'Dr. H. Richter';
+      const date = document.getElementById('ncrDate').value || '2026-12-21';
+      const sevCls = sev === 'Critical' ? 'bg-status-delayed-bg text-status-delayed' : sev === 'Major' ? 'bg-status-risk-bg text-status-risk' : 'bg-light-surface-container text-light-on-surface-variant';
+      const tbody = document.getElementById('ncrTableBody');
+      const tr = document.createElement('tr');
+      tr.className = 'hover:bg-light-surface-container-low transition-colors';
+      tr.dataset.severity = sev;
+      tr.dataset.status = 'Open';
+      tr.dataset.site = site;
+      tr.innerHTML = `
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><a href="../quality-issue-details/QualityIssueDetails.html" class="font-mono text-mono-md text-light-primary hover:underline">NCR-2026-0143</a></td>
+        <td class="px-gutter-md py-gutter-sm font-medium text-light-on-surface">${title}</td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">${site}</td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap font-mono text-mono-md text-light-on-surface">${line}</td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">${cat}</td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center px-2 py-0.5 rounded ${sevCls} font-label text-label-sm">${sev}</span></td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface-variant">${rep}</td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap tabular-nums text-light-on-surface-variant">${date}</td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-light-on-surface">${owner}</td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap"><span class="inline-flex items-center px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">Open</span></td>
+        <td class="px-gutter-md py-gutter-sm whitespace-nowrap text-right"><a href="../quality-issue-details/QualityIssueDetails.html" class="text-light-primary font-label text-label-sm hover:underline">Inspect</a></td>
+      `;
+      tbody.prepend(tr);
+      modal.close();
+    });
+
+    function resolveRow(btn) {
+      const row = btn.closest('tr');
+      const statusCell = row.children[9];
+      statusCell.innerHTML = '<span class="inline-flex items-center px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">Resolved</span>';
+      row.dataset.status = 'Resolved';
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('ncrSearch').value.toLowerCase();
+      const sev = document.getElementById('severityFilter').value;
+      const st = document.getElementById('statusFilter').value;
+      const site = document.getElementById('siteFilter').value;
+      document.querySelectorAll('#ncrTableBody tr').forEach(tr => {
+        const text = tr.textContent.toLowerCase();
+        const ok = (!q || text.includes(q)) &&
+                   (sev === 'all' || tr.dataset.severity === sev) &&
+                   (st === 'all' || tr.dataset.status === st) &&
+                   (site === 'all' || tr.dataset.site === site);
+        tr.hidden = !ok;
+      });
+    }
+    ['ncrSearch', 'severityFilter', 'statusFilter', 'siteFilter'].forEach(id => {
+      document.getElementById(id).addEventListener('input', applyFilters);
+      document.getElementById(id).addEventListener('change', applyFilters);
+    });
+  </script>
+
+
+</body></html>

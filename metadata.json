@@ -1,0 +1,6 @@
+{
+  "name": "FactoryIQ",
+  "description": "Unify production, quality, supply chain and customer operations through one intelligent manufacturing platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

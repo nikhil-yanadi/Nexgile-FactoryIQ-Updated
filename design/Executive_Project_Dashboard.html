@@ -1,0 +1,664 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Executive Project Dashboard — FactoryIQ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="18407a855b2fc4f3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-navy': '#101B2D',
+        'sidebar-surface': '#1B2940',
+        'sidebar-border': '#25354E',
+        'on-sidebar': '#F1F5F9',
+        'on-sidebar-muted': '#94A3B8',
+        'status-healthy': '#15803D',
+        'status-healthy-bg': '#DCFCE7',
+        'on-status-healthy': '#EFF4F1',
+        'status-risk': '#B45309',
+        'status-risk-bg': '#FEF3C7',
+        'on-status-risk': '#F6F2EF',
+        'status-delayed': '#B91C1C',
+        'status-delayed-bg': '#FEE2E2',
+        'on-status-delayed': '#E6D3D3',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#0F766E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CCFBF1',
+        'light-on-tertiary-container': '#134E4A',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F4F6FA',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F4F6FA',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#101B2D',
+        'light-inverse-on-surface': '#F1F5F9',
+        'light-inverse-primary': '#93C5FD',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#5EEAD4',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#115E59',
+        'dark-on-tertiary-container': '#CCFBF1',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1320',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0B1320',
+        'dark-surface-dim': '#080E18',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#080E18',
+        'dark-surface-container-low': '#101B2D',
+        'dark-surface-container': '#172338',
+        'dark-surface-container-high': '#1E2D45',
+        'dark-surface-container-highest': '#283954',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#2563EB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="flex min-h-screen">
+    <!-- Persistent Dark Navy Sidebar -->
+    <aside class="w-60 shrink-0 bg-sidebar-navy text-on-sidebar flex flex-col border-r border-sidebar-border min-h-screen">
+      <div class="h-14 px-gutter-md flex items-center gap-gutter-sm border-b border-sidebar-border">
+        <div class="w-8 h-8 rounded bg-light-primary flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5 text-light-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01M9 12h.01M15 12h.01"></path>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="font-headline text-title-md text-on-sidebar leading-none">FactoryIQ</div>
+          <div class="font-body text-label-sm text-on-sidebar-muted mt-0.5">Manufacturing Portal</div>
+        </div>
+      </div>
+
+      <nav class="flex-1 py-gutter-md px-gutter-sm space-y-1 overflow-y-auto" aria-label="Primary Navigation">
+        <a href="../executive-project-dashboard/ExecutiveProjectDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded bg-sidebar-surface text-on-sidebar font-label text-label-md border-l-2 border-light-primary">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+
+        <div>
+          <a href="../project-portfolio/ProjectPortfolio.html" class="flex items-center justify-between px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_managed</span>
+              <span>Programs &amp; Projects</span>
+            </span>
+          </a>
+          <div class="ml-7 mt-0.5 space-y-0.5 border-l border-sidebar-border pl-2">
+            <a href="../project-portfolio/ProjectPortfolio.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Project Portfolio</a>
+            <a href="../project-details/ProjectDetails.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Project Details</a>
+            <a href="../milestone-planning/MilestonePlanning.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Milestones &amp; Gantt</a>
+            <a href="../work-order-management/WorkOrderManagement.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Work Orders</a>
+          </div>
+        </div>
+
+        <div>
+          <a href="../production-operations-dashboard/ProductionOperationsDashboard.html" class="flex items-center justify-between px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">precision_manufacturing</span>
+              <span>Production</span>
+            </span>
+          </a>
+          <div class="ml-7 mt-0.5 space-y-0.5 border-l border-sidebar-border pl-2">
+            <a href="../production-operations-dashboard/ProductionOperationsDashboard.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Operations Dashboard</a>
+            <a href="../production-line-details/ProductionLineDetails.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Line Details</a>
+            <a href="../multi-site-capacity/MultiSiteCapacityView.html" class="block px-2 py-1 rounded text-body-sm text-on-sidebar-muted hover:text-on-sidebar">Multi-Site Capacity</a>
+          </div>
+        </div>
+
+        <a href="../quality-in-line-visibility/QualityInLineVisibility.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+          <span>Quality &amp; Compliance</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+          <span>Supply Chain</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+          <span>Inventory</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+          <span>After-Sales Service</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+          <span>Documents &amp; Knowledge</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+          <span>Analytics &amp; Reports</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded text-on-sidebar-muted hover:bg-sidebar-surface hover:text-on-sidebar font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+
+      <div class="p-gutter-md border-t border-sidebar-border text-body-sm text-on-sidebar-muted">
+        <div class="flex items-center justify-between">
+          <span>MES Sync</span>
+          <span class="inline-flex items-center gap-1.5 text-status-healthy-bg font-label text-label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-status-healthy-bg"></span>Live
+          </span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <nav class="flex items-center gap-1.5 text-body-sm text-light-on-surface-variant" aria-label="Breadcrumb">
+            <span>FactoryIQ</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+            <span>Programs &amp; Projects</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+            <span class="text-light-on-surface font-medium">Executive Project Dashboard</span>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Facility Selector -->
+          <div class="relative">
+            <select aria-label="Organization or facility selector" class="h-8 pl-2.5 pr-7 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md focus:border-light-primary focus:ring-0">
+              <option>Global Operations (All 4 Sites)</option>
+              <option>Stuttgart Plant (DE-01)</option>
+              <option>Austin Fab (US-02)</option>
+              <option>Penang Assembly (MY-03)</option>
+              <option>Monterrey Plant (MX-04)</option>
+            </select>
+          </div>
+
+          <!-- Global Search -->
+          <div class="relative hidden md:block">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-2.5 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search programs, WOs, lines..." class="h-8 w-56 pl-8 pr-3 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:bg-light-surface-container-lowest focus:ring-0">
+          </div>
+
+          <!-- Notification Bell -->
+          <div class="relative">
+            <button id="notifBtn" type="button" aria-label="Open notifications" class="relative w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">notifications</span>
+              <span class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-light-error text-light-on-error font-label text-label-sm flex items-center justify-center tabular-nums">4</span>
+            </button>
+            <div id="notifPanel" hidden class="absolute right-0 mt-2 w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg z-30">
+              <div class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface">Operational Alerts</span>
+                <span class="font-label text-label-sm text-light-primary">4 Unread</span>
+              </div>
+              <div class="divide-y divide-light-outline-variant max-h-72 overflow-y-auto">
+                <div class="p-gutter-sm hover:bg-light-surface-container-low">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-sm text-status-delayed">Delayed Milestone</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">12m ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface mt-0.5">PRG-2026-014 Avionics Controller: Customs hold on Tier-1 FPGA batch.</p>
+                </div>
+                <div class="p-gutter-sm hover:bg-light-surface-container-low">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-sm text-status-risk">Quality Drift</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">38m ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface mt-0.5">SMT Line A-02 AOI solder-bridge rate reached 1.4% (threshold 1.0%).</p>
+                </div>
+                <div class="p-gutter-sm hover:bg-light-surface-container-low">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-sm text-status-healthy">Gate Approved</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">2h ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface mt-0.5">PRG-2026-008 800V SiC Inverter passed PVT Gate 4 in Stuttgart.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" aria-label="Help documentation" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">help</span>
+          </button>
+
+          <!-- User Profile -->
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md flex items-center justify-center">MV</div>
+            <div class="hidden lg:block leading-tight">
+              <div class="font-label text-label-md text-light-on-surface">Marcus Vance</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">VP Global Operations</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="flex-1 p-page-margin space-y-section max-w-[1440px] w-full mx-auto">
+        <!-- Page Title Row -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Executive Project Dashboard</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Global manufacturing program health, schedule adherence, and critical path risk across 4 facilities.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <a href="../project-portfolio/ProjectPortfolio.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">table_view</span>
+              <span data-design-text-token="label-lg">Open Portfolio</span>
+            </a>
+            <a href="../milestone-planning/MilestonePlanning.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">timeline</span>
+              <span data-design-text-token="label-lg">Gantt Schedule</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 6 KPI Cards -->
+        <section aria-label="Program KPIs" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-gutter-md">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-1">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Active Programs</h2>
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">folder_managed</span>
+            </header>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface tabular-nums">42</span>
+              <span class="font-body text-body-sm text-status-healthy">+3 Q4</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-1">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Projects On Track</h2>
+              <span class="w-2.5 h-2.5 rounded-full bg-status-healthy" aria-hidden="true"></span>
+            </header>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface tabular-nums">31</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">73.8%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-1">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Projects At Risk</h2>
+              <span class="w-2.5 h-2.5 rounded-full bg-status-risk" aria-hidden="true"></span>
+            </header>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-status-risk tabular-nums">7</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">16.7%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-1">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Delayed Projects</h2>
+              <span class="w-2.5 h-2.5 rounded-full bg-status-delayed" aria-hidden="true"></span>
+            </header>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-status-delayed tabular-nums">4</span>
+              <span class="font-body text-body-sm text-status-delayed">+1 wk</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-1">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Overall Completion</h2>
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">donut_large</span>
+            </header>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface tabular-nums">74.8%</span>
+              <span class="font-body text-body-sm text-status-healthy">+2.1%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-1">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">On-Time Delivery</h2>
+              <span class="material-symbols-outlined text-title-md text-status-healthy" aria-hidden="true">verified</span>
+            </header>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface tabular-nums">91.4%</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Target 92%</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Charts Row -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+          <!-- Portfolio Health Chart -->
+          <article class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between">
+            <header class="flex items-center justify-between mb-gutter-md">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface">Project Portfolio Health</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">42 active programs by risk posture</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface-variant">Q4 2026</span>
+            </header>
+
+            <div class="flex items-center justify-center gap-gutter-lg my-auto py-2">
+              <svg viewBox="0 0 140 140" class="w-36 h-36 shrink-0" role="img" aria-label="Portfolio health donut chart: 31 healthy, 7 at risk, 4 delayed">
+                <circle cx="70" cy="70" r="52" fill="none" stroke="#E2E8F0" stroke-width="18"></circle>
+                <!-- Healthy: 73.8% -> 241.1 / 326.7 -->
+                <circle cx="70" cy="70" r="52" fill="none" stroke="#15803D" stroke-width="18" stroke-dasharray="241 327" stroke-dashoffset="0" transform="rotate(-90 70 70)"></circle>
+                <!-- At Risk: 16.7% -> 54.5 / 326.7 -->
+                <circle cx="70" cy="70" r="52" fill="none" stroke="#B45309" stroke-width="18" stroke-dasharray="55 327" stroke-dashoffset="-241" transform="rotate(-90 70 70)"></circle>
+                <!-- Delayed: 9.5% -> 31.1 / 326.7 -->
+                <circle cx="70" cy="70" r="52" fill="none" stroke="#B91C1C" stroke-width="18" stroke-dasharray="31 327" stroke-dashoffset="-296" transform="rotate(-90 70 70)"></circle>
+                <text x="70" y="66" text-anchor="middle" class="fill-light-on-surface font-display text-headline-lg font-semibold">42</text>
+                <text x="70" y="84" text-anchor="middle" class="fill-light-on-surface-variant font-body text-label-sm">Programs</text>
+              </svg>
+
+              <div class="space-y-gutter-sm flex-1">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="flex items-center gap-2 text-light-on-surface"><span class="w-2.5 h-2.5 rounded-sm bg-status-healthy"></span>Healthy</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums">31 (73.8%)</span>
+                </div>
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="flex items-center gap-2 text-light-on-surface"><span class="w-2.5 h-2.5 rounded-sm bg-status-risk"></span>At Risk</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums">7 (16.7%)</span>
+                </div>
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="flex items-center gap-2 text-light-on-surface"><span class="w-2.5 h-2.5 rounded-sm bg-status-delayed"></span>Delayed</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums">4 (9.5%)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Planned vs Actual Progress Chart -->
+          <article class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm mb-gutter-md">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface">Planned vs Actual Progress</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Cumulative milestone completion curve across active programs (%)</p>
+              </div>
+              <div class="flex items-center gap-gutter-md text-body-sm">
+                <span class="flex items-center gap-1.5 text-light-on-surface-variant"><span class="w-3 h-0.5 bg-light-outline inline-block"></span>Planned Baseline</span>
+                <span class="flex items-center gap-1.5 text-light-on-surface font-medium"><span class="w-3 h-0.5 bg-light-primary inline-block"></span>Actual Execution</span>
+              </div>
+            </header>
+
+            <svg viewBox="0 0 640 190" class="w-full h-48" role="img" aria-label="Planned vs actual progress line chart from Jul to Dec">
+              <!-- Gridlines -->
+              <line x1="40" y1="20" x2="620" y2="20" stroke="#E2E8F0" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="55" x2="620" y2="55" stroke="#E2E8F0" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="90" x2="620" y2="90" stroke="#E2E8F0" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="125" x2="620" y2="125" stroke="#E2E8F0" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="160" x2="620" y2="160" stroke="#CBD5E1"></line>
+              <!-- Y-axis labels -->
+              <text x="32" y="24" text-anchor="end" class="fill-light-on-surface-variant text-label-sm">100%</text>
+              <text x="32" y="59" text-anchor="end" class="fill-light-on-surface-variant text-label-sm">75%</text>
+              <text x="32" y="94" text-anchor="end" class="fill-light-on-surface-variant text-label-sm">50%</text>
+              <text x="32" y="129" text-anchor="end" class="fill-light-on-surface-variant text-label-sm">25%</text>
+              <text x="32" y="164" text-anchor="end" class="fill-light-on-surface-variant text-label-sm">0%</text>
+              <!-- Planned Line -->
+              <polyline fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 4" points="70,138 175,115 280,92 385,72 490,48 595,30"></polyline>
+              <!-- Actual Area & Line -->
+              <polygon fill="#DBEAFE" fill-opacity="0.35" points="70,140 175,118 280,98 385,80 490,60 595,55 595,160 70,160"></polygon>
+              <polyline fill="none" stroke="#2563EB" stroke-width="2.5" points="70,140 175,118 280,98 385,80 490,60 595,55"></polyline>
+              <!-- Data points -->
+              <circle cx="70" cy="140" r="3.5" fill="#2563EB"></circle>
+              <circle cx="175" cy="118" r="3.5" fill="#2563EB"></circle>
+              <circle cx="280" cy="98" r="3.5" fill="#2563EB"></circle>
+              <circle cx="385" cy="80" r="3.5" fill="#2563EB"></circle>
+              <circle cx="490" cy="60" r="3.5" fill="#2563EB"></circle>
+              <circle cx="595" cy="55" r="4" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"></circle>
+              <!-- X-axis labels -->
+              <text x="70" y="178" text-anchor="middle" class="fill-light-on-surface-variant text-label-sm">Jul</text>
+              <text x="175" y="178" text-anchor="middle" class="fill-light-on-surface-variant text-label-sm">Aug</text>
+              <text x="280" y="178" text-anchor="middle" class="fill-light-on-surface-variant text-label-sm">Sep</text>
+              <text x="385" y="178" text-anchor="middle" class="fill-light-on-surface-variant text-label-sm">Oct</text>
+              <text x="490" y="178" text-anchor="middle" class="fill-light-on-surface-variant text-label-sm">Nov</text>
+              <text x="595" y="178" text-anchor="middle" class="fill-light-on-surface font-medium text-label-sm">Dec (74.8%)</text>
+            </svg>
+          </article>
+        </section>
+
+        <!-- Bottom 3-Column Operational Panels -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+          <!-- Upcoming Milestones -->
+          <article class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm overflow-hidden">
+            <header class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between">
+              <h2 class="font-title text-title-md text-light-on-surface">Upcoming Milestones</h2>
+              <a href="../milestone-planning/MilestonePlanning.html" class="font-label text-label-md text-light-primary hover:underline">View Gantt</a>
+            </header>
+            <div class="divide-y divide-light-outline-variant">
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-mono-md text-light-primary">PRG-2026-008</span>
+                    <span class="font-body text-body-md text-light-on-surface font-medium truncate">PVT Line Qualification Sign-off</span>
+                  </div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Stuttgart Plant · Owner: Elena Rostova</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="font-mono text-mono-md text-light-on-surface">Dec 24</div>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">On Track</span>
+                </div>
+              </div>
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-mono-md text-light-primary">PRG-2026-014</span>
+                    <span class="font-body text-body-md text-light-on-surface font-medium truncate">DVT Thermal Chamber Cert</span>
+                  </div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Austin Fab · Owner: David Chen</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="font-mono text-mono-md text-status-delayed">Dec 22</div>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">Delayed</span>
+                </div>
+              </div>
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-mono-md text-light-primary">PRG-2026-019</span>
+                    <span class="font-body text-body-md text-light-on-surface font-medium truncate">Servo Drive Fixture Handover</span>
+                  </div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Penang Assembly · Owner: Sarah Jenkins</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="font-mono text-mono-md text-light-on-surface">Dec 29</div>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded bg-status-risk-bg text-status-risk font-label text-label-sm">At Risk</span>
+                </div>
+              </div>
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-mono-md text-light-primary">PRG-2026-022</span>
+                    <span class="font-body text-body-md text-light-on-surface font-medium truncate">PPAP Level 3 Customer Audit</span>
+                  </div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Monterrey Plant · Owner: Carlos Mendez</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="font-mono text-mono-md text-light-on-surface">Jan 04</div>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded bg-status-healthy-bg text-status-healthy font-label text-label-sm">On Track</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Recent Project Activities -->
+          <article class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm overflow-hidden">
+            <header class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between">
+              <h2 class="font-title text-title-md text-light-on-surface">Recent Project Activities</h2>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Today</span>
+            </header>
+            <div class="p-gutter-md space-y-gutter-md">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary mt-0.5" aria-hidden="true">task_alt</span>
+                <div>
+                  <p class="font-body text-body-sm text-light-on-surface"><span class="font-medium">Elena Rostova</span> approved BOM Rev 4.2 for <span class="font-mono text-mono-md text-light-primary">PRG-2026-008</span>.</p>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">18 mins ago · Stuttgart Plant</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-status-risk mt-0.5" aria-hidden="true">schedule</span>
+                <div>
+                  <p class="font-body text-body-sm text-light-on-surface"><span class="font-medium">Sarah Jenkins</span> flagged 3-day CNC tooling lead-time variance on <span class="font-mono text-mono-md text-light-primary">PRG-2026-019</span>.</p>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">1 hour ago · Penang Assembly</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-status-healthy mt-0.5" aria-hidden="true">precision_manufacturing</span>
+                <div>
+                  <p class="font-body text-body-sm text-light-on-surface">Work Order <span class="font-mono text-mono-md text-light-primary">WO-88412</span> released to SMT Line A-02 (1,200 units).</p>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">2 hours ago · Austin Fab</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant mt-0.5" aria-hidden="true">upload_file</span>
+                <div>
+                  <p class="font-body text-body-sm text-light-on-surface"><span class="font-medium">Carlos Mendez</span> uploaded FMEA &amp; Control Plan v2.1 for Magna Steyr.</p>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">4 hours ago · Monterrey Plant</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Critical Project Alerts -->
+          <article class="lg:col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm overflow-hidden flex flex-col">
+            <header class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between">
+              <h2 class="font-title text-title-md text-light-on-surface">Critical Project Alerts</h2>
+              <span class="inline-flex items-center px-2 py-0.5 rounded bg-status-delayed-bg text-status-delayed font-label text-label-sm">2 Critical</span>
+            </header>
+            <div class="p-gutter-md space-y-gutter-sm flex-1">
+              <div class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low space-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-md text-status-delayed">PRG-2026-014</span>
+                  <span class="font-label text-label-sm text-status-delayed">+4d Slip</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface font-medium">FPGA Lot Customs Hold</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Blocks DVT Thermal Chamber Cert in Austin Fab.</p>
+                <a href="../project-details/ProjectDetails.html" class="inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline pt-1">Inspect Dependency</a>
+              </div>
+
+              <div class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low space-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-md text-status-delayed">PRG-2026-034</span>
+                  <span class="font-label text-label-sm text-status-delayed">+6d Slip</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface font-medium">Capacitor Bank Qualification</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">High-voltage test rig calibration overdue in Monterrey.</p>
+                <a href="../project-details/ProjectDetails.html" class="inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline pt-1">Inspect Dependency</a>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const notifBtn = document.getElementById('notifBtn');
+    const notifPanel = document.getElementById('notifPanel');
+    if (notifBtn && notifPanel) {
+      notifBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        notifPanel.hidden = !notifPanel.hidden;
+      });
+      document.addEventListener('click', () => { notifPanel.hidden = true; });
+      notifPanel.addEventListener('click', (e) => e.stopPropagation());
+    }
+  </script>
+
+
+</body></html>
